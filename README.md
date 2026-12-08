@@ -112,3 +112,4 @@ Run the tests with `flutter test`.
 ## Next
 - Add translations to english
 - Add more exercises for the premium version
+- Add push notifications
